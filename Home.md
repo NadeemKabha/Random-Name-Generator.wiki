@@ -1,0 +1,1 @@
+This program generates random Israeli names using this [website](https://www.behindthename.com), then generates random Israeli phone numbers and E-mails, and puts them in an excel file.
